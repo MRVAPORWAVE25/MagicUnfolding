@@ -360,7 +360,7 @@
       }
 
       .save-age::before {
-        content: " · ";
+        content: " Â· ";
       }
 
       .save-button {
@@ -569,7 +569,7 @@
         <svg width="16" height="16" aria-hidden="true">
           <use href="#icon-save" />
         </svg>
-        <span>Game saved – tap to back up</span>
+        <span>Game saved â€“ tap to back up</span>
       </button>
 
       <div id="dpad" aria-hidden="true">
@@ -658,7 +658,7 @@
           document.getElementById("boot").classList.add("done");
         } catch (error) {
           document.getElementById("status").textContent =
-            "Failed to start – please reload the page";
+            "Failed to start â€“ please reload the page";
           throw error;
         }
       });
@@ -674,7 +674,7 @@
         .getElementById("controls")
         .addEventListener("click", () => canvas.focus({ preventScroll: true }));
 
-      // Opens the engine's settings scene, which has no JS API – simulate
+      // Opens the engine's settings scene, which has no JS API â€“ simulate
       // its F1 shortcut instead. The engine samples input once per frame,
       // so a same-frame release would be lost; delay it well past one frame.
       document
@@ -875,7 +875,7 @@
       const iconDownload = `<svg width="18" height="18" aria-hidden="true"><use href="#icon-download"/></svg>`;
       const iconUpload = `<svg width="18" height="18" aria-hidden="true"><use href="#icon-upload"/></svg>`;
       /**
-       * Save slots captured at the first poll – the baseline a later write is compared against
+       * Save slots captured at the first poll â€“ the baseline a later write is compared against
        * @type {Map<number, number> | undefined}
        */
       let saveSlotBaseline;
@@ -1056,7 +1056,7 @@
       function setupSaveHint() {
         const toast = document.getElementById("save-toast");
         toast.querySelector("span").textContent =
-          `Game saved – ${hasTouchscreen ? "tap" : "click"} to back up`;
+          `Game saved â€“ ${hasTouchscreen ? "tap" : "click"} to back up`;
         toast.addEventListener("click", () => {
           hideSaveToast();
           openSaveDialog();
