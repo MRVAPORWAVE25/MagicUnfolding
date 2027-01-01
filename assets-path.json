@@ -1,0 +1,8 @@
+{
+    "base":  "https://raw.githubusercontent.com/MRVAPORWAVE25/MagicUnfolding/fd810189ec927474fe5394c5886880c0a091e378/",
+    "prefix":  "games/default/",
+    "exclude":  [
+                    "index.json"
+                ],
+    "commit":  "fd810189ec927474fe5394c5886880c0a091e378"
+}
