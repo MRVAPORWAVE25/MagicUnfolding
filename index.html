@@ -8,7 +8,7 @@
     />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#000000" />
-    <title>EasyRPG Player</title>
+    <title>Magic Unfolding</title>
     <style>
       :root {
         --color-gray: hsl(0 0% 55%);
@@ -19,6 +19,12 @@
         --save-fill: rgb(255 255 255 / 0.05);
         --save-fill-hover: rgb(255 255 255 / 0.09);
         --save-line: rgb(255 255 255 / 0.09);
+      }
+
+      html, body, #viewport {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
       }
 
       html {
@@ -598,13 +604,12 @@
       </div>
     </div>
 
+    <script src="asset-paths.js"></script>
     <script type="text/javascript" src="index.js"></script>
 
     <script type="module">
       const gameId = new URLSearchParams(location.search).get("game");
-      if (gameId) {
-        document.title = `${gameId} – EasyRPG Player`;
-      }
+      document.title = "Magic Unfolding";
 
       const hasTouchscreen = window.matchMedia(
         "(hover: none), (pointer: coarse)",
@@ -644,7 +649,7 @@
       window.addEventListener("load", async () => {
         try {
           window.easyrpgPlayer = await createEasyRpgPlayer({
-            game: undefined,
+            game: "default",
             saveFs: undefined,
           });
           easyrpgPlayer.initApi();
