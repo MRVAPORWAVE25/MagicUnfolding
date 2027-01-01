@@ -1,5 +1,5 @@
 (() => {
-  const base = "https://raw.githubusercontent.com";
+  const base = "https://raw.githubusercontent.com/MRVAPORWAVE25/MagicUnfolding/fd810189ec927474fe5394c5886880c0a091e378/";
   const open = XMLHttpRequest.prototype.open;
   XMLHttpRequest.prototype.open = function (method, url, ...args) {
     const resolved = new URL(url, location.href);
