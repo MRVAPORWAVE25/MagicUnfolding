@@ -1,5 +1,5 @@
 (() => {
-  const base = "https://https://githubusercontent.com";
+  const base = "https://raw.githubusercontent.com";
   const open = XMLHttpRequest.prototype.open;
   XMLHttpRequest.prototype.open = function (method, url, ...args) {
     const resolved = new URL(url, location.href);
